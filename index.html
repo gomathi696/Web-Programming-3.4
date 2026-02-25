@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+
+<head><link rel="stylesheet" href="styles.css"></head>
+
+<title>Travel Booking Form</title>
+
+<script>
+	function updateCities(){
+	var country=document.getElementById("country").value;
+	var cityList=document.getElementById("city");
+	cityList.innerHTML="";
+	if(country== "USA"){
+	cityList.options[0]=new Option("NewYork", "New York");
+	cityList.options[1]=new Option("Los Angeles", "Los Angeles");
+	cityList.options[2]=new Option("Chicago", "Chicago");
+	}
+	if(country== "UK"){
+	cityList.options[0]=new Option("London", "London");
+	cityList.options[1]=new Option("Manchester", "Manchester");
+	cityList.options[2]=new Option("Birmingham", "Birmingham");
+	}
+	if(country== "India"){
+	cityList.options[0]=new Option("Delhi", "Delhi");
+	cityList.options[1]=new Option("Mumbai", "Mumbai");
+	cityList.options[2]=new Option("Chennai", "Chennai");
+	}
+	if(country== "Australia"){
+	cityList.options[0]=new Option("Sydney", "Sydney");
+	cityList.options[1]=new Option("Melbourne", "Melbourne");
+	cityList.options[2]=new Option("Brisbane", "Brisbane");
+	}
+	}
+	function showSelection(){
+	var country=document.getElementById("country").value;
+	var city=document.getElementById("city").value;
+	alert("Country selected is: " + country.toUpperCase() + "\nCity selected is: " + city);
+	}
+	window.onload=function(){updateCities();}
+</script>
+
+<body>
+	<h2>Travel Booking Form</h2>
+	<form onsubmit="showSelection(); return false">
+		
+		<label>Select Country</label>
+		<select id="country" onchange="updateCities()">
+		<option>--Choose--</option>
+		<option value="USA">USA</option>
+		<option value="UK">UK</option>
+		<option value="India">India</option>
+		<option value="Australia">Australia</option>
+		</select><br><br>
+		
+		<label>Available Cities</label>
+		<select id="city" size="4">
+		<option>--Choose city--</option>
+		</select>
+		<br><br>
+		
+		<input type="submit" value="Book Now">
+	</form>
+</body>
+</html>

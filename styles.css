@@ -1,0 +1,48 @@
+/* Style body */
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+/* Center heading */
+h2{
+    text-align: center;
+}
+
+/* Style form */
+form{
+    width: 350px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Bold labels */
+label{
+    font-weight: bold;
+}
+
+/* Style dropdowns */
+select{
+    width: 100%;
+    padding: 5px;
+    margin-top: 5px;
+}
+
+/* Style submit button */
+input[type="submit"]{
+    width: 100%;
+    padding: 8px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+/* Hover effect */
+input[type="submit"]:hover{
+    background-color: #45a049;
+}
